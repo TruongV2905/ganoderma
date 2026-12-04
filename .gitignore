@@ -1,0 +1,52 @@
+# =========================================
+# Secrets & Credentials (NEVER COMMIT)
+# =========================================
+.env
+.env.*
+!.env.example
+*google-drive*.json
+*service-account*.json
+.credentials.yaml
+
+# =========================================
+# Dependencies & Build Outputs
+# =========================================
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# =========================================
+# Python & Virtual Environments
+# =========================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# =========================================
+# DSH Runtime & SQLite State
+# =========================================
+server/.dsh/
+.mlops/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# =========================================
+# Workspaces (images, datasets, models, runs, artifacts, .env, .venv)
+# =========================================
+workspaces/
+*.pt
+*.onnx
+*.cache
+
+# =========================================
+# Logs, OS & Editor Files
+# =========================================
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
